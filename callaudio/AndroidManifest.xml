@@ -7,6 +7,9 @@
     package="org.lineageos.a23.callaudio"
     android:sharedUserId="android.uid.system">
 
+    <!-- Telecom only binds non-UI InCallServices of apps holding it. -->
+    <uses-permission android:name="android.permission.CONTROL_INCALL_EXPERIENCE" />
+
     <application
         android:name=".CallAudioApp"
         android:label="A23 call audio"

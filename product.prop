@@ -36,6 +36,7 @@ ro.surface_flinger.supports_background_blur=0
 ro.sf.blurs_are_expensive=1
 persist.sysui.disableBlur=true
 ro.launcher.blur.appLaunch=0
+ro.launcher.depth.widget=false
 
 # Background dexopt competed with the foreground for all 8 cores and memory
 # (the phone froze during an idle-maintenance dexopt). Keep it on the
