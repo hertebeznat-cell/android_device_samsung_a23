@@ -1,0 +1,39 @@
+# All blobs are from A235FXXSEEZB1 unless pinned
+
+# Bluetooth audio (AOSP HAL 2.0 for Android 11 vendors) - from motorola racer RPD31.Q4U-39-26-4
+vendor/lib/hw/android.hardware.bluetooth.audio@2.0-impl.so:odm/lib/hw/android.hardware.bluetooth.audio@2.0-impl.so;MODULE_SUFFIX=_a23|a9e5f0c444b33274f2b14a3120bd8266cb9a6321
+vendor/lib/hw/audio.bluetooth.default.so:odm/lib/hw/audio.bluetooth.default.so;MODULE_SUFFIX=_a23|444dc4a9b1b8caa1fe585e443445e0aa9e2b8d46
+vendor/lib/libbluetooth_audio_session.so:odm/lib/libbluetooth_audio_session.so;MODULE_SUFFIX=_a23|1cc6f27308f90d8476126b47dd3209e75777f87a
+
+# Media
+odm/etc/media_profiles_V1_0.xml
+
+# NFC SKUs
+odm/etc/permissions/sku_hce/android.hardware.nfc.hce.xml
+odm/etc/permissions/sku_hce/android.hardware.nfc.hcef.xml
+odm/etc/permissions/sku_hce/android.hardware.nfc.xml
+odm/etc/permissions/sku_hce/com.nxp.mifare.xml
+odm/etc/permissions/sku_hceese/android.hardware.nfc.ese.xml
+odm/etc/permissions/sku_hceese/android.hardware.nfc.hce.xml
+odm/etc/permissions/sku_hceese/android.hardware.nfc.hcef.xml
+odm/etc/permissions/sku_hceese/android.hardware.nfc.xml
+odm/etc/permissions/sku_hceese/com.nxp.mifare.xml
+odm/etc/permissions/sku_hcesim/android.hardware.nfc.hce.xml
+odm/etc/permissions/sku_hcesim/android.hardware.nfc.hcef.xml
+odm/etc/permissions/sku_hcesim/android.hardware.nfc.uicc.xml
+odm/etc/permissions/sku_hcesim/android.hardware.nfc.xml
+odm/etc/permissions/sku_hcesim/com.nxp.mifare.xml
+odm/etc/permissions/sku_hcesimese/android.hardware.nfc.ese.xml
+odm/etc/permissions/sku_hcesimese/android.hardware.nfc.hce.xml
+odm/etc/permissions/sku_hcesimese/android.hardware.nfc.hcef.xml
+odm/etc/permissions/sku_hcesimese/android.hardware.nfc.uicc.xml
+odm/etc/permissions/sku_hcesimese/android.hardware.nfc.xml
+odm/etc/permissions/sku_hcesimese/com.nxp.mifare.xml
+odm/etc/vintf/manifest_disabled.xml
+odm/etc/vintf/manifest_hce.xml
+odm/etc/vintf/manifest_hceese.xml
+odm/etc/vintf/manifest_hcesim.xml
+odm/etc/vintf/manifest_hcesimese.xml
+
+# ueventd
+vendor/ueventd.rc:odm/etc/ueventd.rc
