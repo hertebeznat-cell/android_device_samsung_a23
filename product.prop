@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+
 # Graphics: the Android 11 Adreno 610 driver is safest with GL composition.
 # Product props load last, overriding the empty stock ro.hwui.use_vulkan.
 debug.renderengine.backend=skiaglthreaded
